@@ -1,4 +1,3 @@
-Repo init
 # La mia prima repository
 
 Questo progetto è una semplice applicazione Python creata come esercitazione
