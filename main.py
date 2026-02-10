@@ -15,3 +15,4 @@ hobbies = ["Programmare", "Leggere", "Dormire"]
 print("Ecco i tuoi hobby di default:")
 for hobby in hobbies:
     print("- " + hobby)
+print("Grazie " + nome + ". Arrivederci!")
