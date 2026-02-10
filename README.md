@@ -1,8 +1,8 @@
-Repo ini
+Repo init
 # La mia prima repository
 
 Questo progetto è una semplice applicazione Python creata come esercitazione
-per imparare le basi di Git, GitHub e Python.
+per imparare le basi di **Git**, **GitHub** e **Python**.
 
 Il programma:
 - saluta l’utente
