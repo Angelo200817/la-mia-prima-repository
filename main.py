@@ -11,3 +11,7 @@ ripetizioni = int(input("Quante volte vuoi stampare il nome?"))
 while contatore < ripetizioni :
     print(nome)
     contatore += 1
+hobbies = ["Programmare", "Leggere", "Dormire"]
+print("Ecco i tuoi hobby di default:")
+for hobby in hobbies:
+    print("- " + hobby)
